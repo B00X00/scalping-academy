@@ -1,0 +1,6 @@
+:HL["/scalping-academy/_next/static/chunks/28if8e2sfnskg.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"large-densities","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"lesson","h":96,"c":"$Q2"}]]
+0:{"b":"aLUu4syNpxGYnQZQFwpVF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

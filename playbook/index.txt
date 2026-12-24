@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/scalping-academy/_next/static/chunks/05s63iuln5m8j.js"
+3:"ProgressProvider"
+4:I[83429,["$2"],"$3"]
+5:I[36852,["$2"],"SiteHeader"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:I[22016,["$2"],""]
+9:I[27631,["$2"],"MobileTabBar"]
+d:I[47257,["$2"],"ClientPageRoot"]
+e:"/scalping-academy/_next/static/chunks/1___m69frxygk.js"
+f:I[5508,["$2","$e"],"default"]
+12:I[97367,["$2"],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+18:"MetadataBoundary"
+19:I[97367,["$2"],"$18"]
+1b:I[68027,["$2"],"default",1]
+:HL["/scalping-academy/_next/static/chunks/28if8e2sfnskg.css","style"]
+:HC["/",""]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"Component":"$f","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@10","$@11"]}}],[["$","script","script-0",{"src":"/scalping-academy/_next/static/chunks/1___m69frxygk.js","async":true,"nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"playbook","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","playbook",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/scalping-academy/_next/static/chunks/28if8e2sfnskg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/scalping-academy/_next/static/chunks/05s63iuln5m8j.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"h-full antialiased","children":[["$","head",null,{"children":[["$","meta",null,{"property":"og:title","content":"Академия скальпинга"}],["$","meta",null,{"property":"og:image","content":"/scalping-academy/og.jpg"}],["$","meta",null,{"property":"og:image:type","content":"image/jpeg"}],["$","meta",null,{"property":"og:image:width","content":"1200"}],["$","meta",null,{"property":"og:image:height","content":"630"}],["$","meta",null,{"name":"twitter:card","content":"summary_large_image"}]]}],["$","body",null,{"className":"flex min-h-full flex-col pb-[72px] lg:pb-0","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"flex-1","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"wrap py-16","children":[["$","h1",null,{"className":"text-3xl font-extrabold","children":"Страница не найдена"}],["$","p",null,{"className":"mt-3 text-[var(--muted)]","children":"Такого урока или раздела нет. Вернитесь к программе курса."}],["$","$L8",null,{"href":"/course","className":"btn btn-primary mt-6","children":"Открыть курс"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-16 border-t border-[var(--line)] py-10 text-sm text-[var(--muted)]","children":[["$","div",null,{"className":"wrap grid gap-6 md:grid-cols-[1.4fr_1fr]","children":[["$","div",null,{"children":[["$","p",null,{"className":"text-base font-bold text-[var(--text)]","children":"Академия скальпинга"}],["$","p",null,{"className":"mt-2 max-w-xl","children":"Учебная платформа по работе со стаканом, лентой принтов и Order Flow на криптовалютном рынке. Материалы носят образовательный характер и не являются индивидуальной инвестиционной рекомендацией."}]]}],["$","div",null,{"className":"grid grid-cols-2 gap-2","children":[["$","$L8",null,{"href":"/course","className":"min-h-12 content-center hover:text-[var(--text)]","children":"Программа"}],["$","$L8",null,{"href":"/drills","className":"min-h-12 content-center hover:text-[var(--text)]","children":"Тренажёр"}],["$","$L8",null,{"href":"/playbook","className":"min-h-12 content-center hover:text-[var(--text)]","children":"PlayBook"}],["$","$L8",null,{"href":"/journal","className":"min-h-12 content-center hover:text-[var(--text)]","children":"Дневник"}],["$","$L8",null,{"href":"/glossary","className":"min-h-12 content-center hover:text-[var(--text)]","children":"Словарь"}]]}]]}],["$","div",null,{"className":"wrap mt-8 text-xs text-[var(--faint)]","children":"© 2026 Академия скальпинга. Все права защищены."}]]}],["$","$L9",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/scalping-academy/_next/static/chunks/28if8e2sfnskg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"aLUu4syNpxGYnQZQFwpVF"}
+b:C
+10:{}
+11:"$c:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[27201,["$2"],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"Академия скальпинга — стакан, DOM и Order Flow"}],["$","meta","1",{"name":"description","content":"Флагманский курс скальпинга криптовалют по стакану: 9 модулей, 45 уроков, 8 недель и 60% практики в DOM и ленте принтов."}],["$","link","2",{"rel":"icon","href":"/scalping-academy/icon.png","type":"image/png","sizes":"64x64"}],["$","$L1c","3",{}]]
